@@ -8,7 +8,12 @@ If you'll make several pedals in the same enclosure, save one copy as an Affinit
 
 ## Design
 
-- **Lay out the holes first.** Put circles on the **Holes** layer from your drill template, sized using [[Hole Sizes]]. Everything else fits around them.
+- **Lay out the holes first**, measuring from the center:
+  1. Turn on the **Guides** layer and make sure snapping is on.
+  2. Drag from the corner where the two rulers meet onto the **Center Mark** X. The label under it shows where that is, measured from the top-left corner, so you know where to aim. It snaps to the crossing point, and the rulers now read 0, 0 at the center of the side.
+  3. Draw a circle for each hole on the **Holes** layer, sized using [[Hole Sizes]], and position it by its X and Y distance from the center.
+
+  Everything else fits around the holes. Double-click the ruler corner to put the origin back at the top-left.
 - **Keep text inside the safe area.** Turn on **Guides** to see it. Background color and texture can run right to the edge; that's what the extra space is for.
 - **Work in millimeters.** The document is already set up at real size, so a 24 mm knob is 24 mm across.
 - **Put each element on its layer** (see [[Template Layers]]). Select a layer before you draw, and new objects land in it.

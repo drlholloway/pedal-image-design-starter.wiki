@@ -8,7 +8,7 @@ Each template comes with the same layers, bottom to top. Keeping each kind of el
 | **Labels** | Knob names (GAIN, TONE, LEVEL), switch positions, IN/OUT/DC | Yes |
 | **Holes** | Circles marking drill positions | **No** |
 | **Knobs & Switches** | Images of the knobs, footswitch and LED to preview the finished pedal | **No** |
-| **Guides** (hidden) | Artboard edge, 3 mm safe area, center lines | **No** |
+| **Guides** (hidden) | Artboard edge, 3 mm safe area, center lines, center mark | **No** |
 
 ## The preview-only layers
 
@@ -19,7 +19,8 @@ Each template comes with the same layers, bottom to top. Keeping each kind of el
 **Guides** is hidden to start. Turn it on to see:
 - the **artboard edge** (solid cyan),
 - the **safe area**, 3 mm in from each edge (dashed); keep text and logos inside it,
-- the **center lines** (dashed), for lining things up symmetrically.
+- the **center lines** (dashed), for lining things up symmetrically,
+- the **center mark**, a small solid X whose lines cross at the exact center of the side, labeled with its position from the top-left corner, for example `(28, 54.25) mm` on a 1590B face. Snap the ruler origin to it (see [[Designing in Affinity]]) to measure hole positions from the center.
 
 **Hide or delete all three before you export for printing.** Anything visible is printed.
 

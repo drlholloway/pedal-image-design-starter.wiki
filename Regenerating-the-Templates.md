@@ -22,6 +22,7 @@ At the top of the script:
 - **`LAYERS`**: the layer names, bottom to top.
 - **`SAFE_MARGIN_MM`**: how far in from the edge the safe-area guide sits.
 - **`GUIDE_COLOR`**, **`GUIDE_STROKE_MM`**: how the guides look.
+- **`CENTER_MARK_MM`**, **`CENTER_LABEL_MM`**: the size of the center X on the **Guides** layer, and of the coordinate label under it.
 
 ## Contributing
 
