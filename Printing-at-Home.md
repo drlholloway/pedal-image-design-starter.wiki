@@ -1,24 +1,62 @@
-No UV printer? You can print your design on **waterslide decal paper** with an ordinary printer, slide it onto the enclosure, and seal it under clear coat. It takes more work than UV printing, but it's cheap and fun.
+No UV printer? You can print your design at home with an ordinary inkjet or laser printer. There are two ways to get it onto the enclosure:
 
-## What you need
+| | [Clear sticker paper](#method-1-clear-sticker-paper) | [Waterslide decals](#method-2-waterslide-decals) |
+|---|---|---|
+| **Effort** | Low: print, cut, stick | More: soak, slide, dry, clear coat |
+| **Look** | Visible sticker edge, slight sheen | Thin film that blends into the paint once clear-coated |
+| **Clear coat** | Optional | Needed |
+| **Good for** | Quick builds, prototypes, first pedals | A finish closer to a painted or printed pedal |
 
-- **Waterslide decal paper** that matches your printer. Inkjet and laser papers are different and aren't interchangeable. Clear paper lets the enclosure show through; white paper gives you solid colours.
+Both methods start the same way.
+
+## Before you print
+
+1. **Hide the preview layers.** In Affinity, hide **Holes**, **Knobs & Switches** and **Guides**.
+2. **Export at 300 DPI or more**, as a PDF or PNG.
+3. **Print at actual size.** Print at 100% scale and turn off any "fit to page" option.
+4. **Test on plain paper first.** Hold the plain-paper print up to the enclosure and check that the size and hole positions line up.
+
+Both kinds of paper are usually clear. Clear paper lets the enclosure show through, so light colours disappear on a dark enclosure. Design with that in mind, use a white version of the paper, or paint the enclosure a light colour first.
+
+## Method 1: Clear sticker paper
+
+Waterproof, printable clear vinyl sticker paper ([for example](https://www.amazon.com/dp/B087CNQ75R)) is the quickest route: print it, cut it out and stick it on.
+
+### What you need
+
+- **Waterproof clear sticker paper** that matches your printer. Check whether it's made for inkjet, laser or both.
+- A pre-drilled enclosure, clean and free of grease.
+- A hobby knife, and a squeegee or credit card.
+- Optional: clear coat for extra scratch resistance.
+
+### Steps
+
+1. **Print** on the glossy side, and let inkjet ink dry fully before handling it.
+2. **Cut it out.** Trim to the artboard edge, or just inside it so the sticker sits inside the enclosure's rounded edges.
+3. **Apply from one edge.** Peel back part of the backing, line that edge up with the enclosure, and smooth the sticker down with a squeegee, pushing air out as you go.
+4. **Open up the holes.** Cut through the sticker over each hole with a sharp hobby knife from the front.
+5. **Optional: clear coat** for extra protection. Test on a spare print first, because some solvents cloud or wrinkle vinyl.
+
+## Method 2: Waterslide decals
+
+Waterslide decal paper leaves a thin film that almost disappears under clear coat. It takes more steps, but the finished pedal looks closer to a professionally printed one.
+
+### What you need
+
+- **Waterslide decal paper** that matches your printer. Inkjet and laser papers are different and aren't interchangeable.
 - **Clear acrylic spray**, if you have an inkjet printer (see step 2).
-- **A pre-drilled enclosure**, painted or bare, clean and free of grease.
+- A pre-drilled enclosure, painted or bare, clean and free of grease.
 - **Clear coat** (lacquer or similar) for the final finish.
 - A hobby knife, a bowl of water, and a soft cloth or squeegee.
 
-## Steps
+### Steps
 
-1. **Export and print at actual size.** In Affinity, hide **Holes**, **Knobs & Switches** and **Guides**, then export a PDF or PNG at 300 DPI or more. Print at 100% scale; turn off any "fit to page" option. Print on plain paper first and hold it up to the enclosure to check the size.
+1. **Print** your design on the decal paper.
 2. **Seal inkjet prints.** Inkjet ink runs in water, so give the print a few light coats of clear acrylic and let it dry before cutting. Laser prints usually don't need this; check your paper's instructions.
 3. **Cut it out**, leaving a small margin.
 4. **Soak** the decal in water until it slides freely on its backing, usually 30 to 60 seconds.
 5. **Slide it into place.** Line it up with the holes, then gently push out water and bubbles from the centre outwards. Let it dry fully.
 6. **Open up the holes.** Once dry, cut through the decal over each hole with a sharp hobby knife from the front.
-7. **Clear coat.** Several light coats rather than one heavy one, with drying time between. Follow the product's instructions for cure time before you assemble the pedal.
+7. **Clear coat.** Apply several light coats rather than one heavy one, with drying time between. Follow the product's instructions for cure time before you assemble the pedal.
 
-## Tips
-
-- On a dark enclosure, clear decal paper hides light colours. Use white decal paper, or paint the enclosure a light colour first.
-- Test your clear coat on a scrap print first. Some solvents make the ink run or wrinkle the decal.
+Test your clear coat on a scrap print first. Some solvents make the ink run or wrinkle the decal.
