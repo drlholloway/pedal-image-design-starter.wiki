@@ -9,4 +9,5 @@
 
 **Reference**
 - [[Enclosure Sizes]]
+- [[Hole Sizes]]
 - [[Regenerating the Templates]]

@@ -1,0 +1,25 @@
+Typical drill sizes for common pedal parts. Use them to draw accurate circles on the **Holes** layer (see [[Template Layers]]), and when you drill.
+
+| Component | Metric | Imperial | Decimal inches |
+|---|---|---|---|
+| 16 mm pot (Alpha style, M7 bushing) | 7 mm | 9/32" | 0.281" |
+| 9 mm pot with threaded bushing | 7 mm | 9/32" | 0.281" |
+| Rotary switch (3/8" bushing) | 9.5 mm | 3/8" | 0.375" |
+| Mini toggle switch (1/4" bushing) | 6.5 mm | 1/4" | 0.250" |
+| 3PDT footswitch | 12 mm | 15/32" | 0.469" |
+| 1/4" jack, Cliff / Switchcraft style | 9.5 mm | 3/8" | 0.375" |
+| 2.1 mm DC jack, panel mount | 12 mm | 15/32" | 0.469" |
+| 5 mm LED with bezel | 8 mm | 5/16" | 0.313" |
+| 5 mm LED, bare | 5 mm | 13/64" | 0.203" |
+| 3 mm LED, bare | 3 mm | 1/8" | 0.125" |
+
+The imperial sizes are the nearest standard drill bits, so they're close to the metric sizes but not identical.
+
+**Always check your actual parts.** Sizes vary between manufacturers, especially DC jacks, LED bezels and 9 mm pots. Measure the threaded bushing with calipers, or check the datasheet, before you drill.
+
+## Tips
+
+- **Drill small first.** Start with a pilot hole and open it up with a step drill bit, which gives clean, round holes in aluminium.
+- **Allow for the finish.** On a painted or powder-coated enclosure, a hole drilled exactly to size can end up tight. Many builders go about 0.5 mm oversize for pots and switches.
+- **Anti-rotation tabs.** Most pots and rotary switches have a small tab beside the bushing. Snap it off with pliers, or drill a small hole for it so the part can't twist.
+- **Leave room for knobs.** The hole is only the bushing; the knob is much larger. Put knob images on the **Knobs & Switches** layer to check they don't collide with each other or cover your labels.

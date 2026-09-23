@@ -14,6 +14,7 @@ Designing graphics for a guitar pedal can be daunting: every enclosure has its o
 ## Reference
 
 - **[[Enclosure Sizes]]**: artboard dimensions for every side of every enclosure.
+- **[[Hole Sizes]]**: drill sizes for pots, switches, jacks and LEDs, in mm and inches.
 - **[[Regenerating the Templates]]**: for contributors changing sizes or layers.
 
 ## Get the templates

@@ -8,7 +8,7 @@ If you'll make several pedals in the same enclosure, save one copy as an Affinit
 
 ## Design
 
-- **Lay out the holes first.** Put circles on the **Holes** layer from your drill template. Everything else fits around them.
+- **Lay out the holes first.** Put circles on the **Holes** layer from your drill template, sized using [[Hole Sizes]]. Everything else fits around them.
 - **Keep text inside the safe area.** Turn on **Guides** to see it. Background colour and texture can run right to the edge; that's what the extra space is for.
 - **Work in millimetres.** The document is already set up at real size, so a 24 mm knob is 24 mm across.
 - **Put each element on its layer** (see [[Template Layers]]). Select a layer before you draw, and new objects land in it.

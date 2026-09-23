@@ -12,7 +12,7 @@ Each template comes with the same layers, bottom to top. Keeping each kind of el
 
 ## The preview-only layers
 
-**Holes** is a reference. Draw a circle for each hole at its real size and position, from your drill template. That keeps labels and logos from landing where the metal will be drilled away.
+**Holes** is a reference. Draw a circle for each hole at its real size (see [[Hole Sizes]]) and position, from your drill template. That keeps labels and logos from landing where the metal will be drilled away.
 
 **Knobs & Switches** is for seeing the finished look. Drop in photos or drawings of the actual knobs and footswitch you'll use, at real size, on top of the holes. You'll quickly see if a label disappears under a knob skirt.
 
