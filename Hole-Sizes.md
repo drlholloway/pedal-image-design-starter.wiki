@@ -2,18 +2,25 @@ Typical drill sizes for common pedal parts. Use them to draw accurate circles on
 
 | Component | Metric | Imperial | Decimal inches |
 |---|---|---|---|
+| **Pots and switches** | | | |
 | 16 mm pot (Alpha style, M7 bushing) | 7 mm | 9/32" | 0.281" |
 | 9 mm pot with threaded bushing | 7 mm | 9/32" | 0.281" |
 | Rotary switch (3/8" bushing) | 9.5 mm | 3/8" | 0.375" |
 | Mini toggle switch (1/4" bushing) | 6.5 mm | 1/4" | 0.250" |
 | 3PDT footswitch | 12 mm | 15/32" | 0.469" |
+| **Jacks** | | | |
 | 1/4" jack, Cliff / Switchcraft style | 9.5 mm | 3/8" | 0.375" |
-| 2.1 mm DC jack, panel mount | 12 mm | 15/32" | 0.469" |
-| 5 mm LED with bezel | 8 mm | 5/16" | 0.313" |
+| 2.1 mm DC jack, panel mount (external nut) | 12 mm | 15/32" | 0.469" |
+| 2.1 mm DC jack, Lumberg | 8 mm | 5/16" | 0.313" |
+| **LEDs** | | | |
 | 5 mm LED, bare | 5 mm | 13/64" | 0.203" |
+| 5 mm LED with bezel | 8 mm | 5/16" | 0.313" |
+| 5 mm LED lens | 6.5 mm | 1/4" | 0.250" |
 | 3 mm LED, bare | 3 mm | 1/8" | 0.125" |
+| 3 mm LED with bezel | 6 mm | 15/64" | 0.234" |
+| 3 mm LED lens | 4.5 mm | 11/64" | 0.172" |
 
-The imperial sizes are the nearest standard drill bits, so they're close to the metric sizes but not identical.
+The imperial sizes are the nearest standard drill bits, so they're close to the metric sizes but not identical. See also PedalPCB's [drill size chart](https://wiki.pedalpcb.com/wiki/Drill_Sizes), the source for the LED bezel, LED lens and Lumberg DC jack sizes.
 
 **Always check your actual parts.** Sizes vary between manufacturers, especially DC jacks, LED bezels and 9 mm pots. Measure the threaded bushing with calipers, or check the datasheet, before you drill.
 
