@@ -7,7 +7,7 @@ No UV printer? You can print your design at home with an ordinary inkjet or lase
 | **Clear coat** | Optional | Needed |
 | **Good for** | Quick builds, prototypes, first pedals | A finish closer to a painted or printed pedal |
 
-Both methods start the same way.
+Both methods start the same way, and either can finish with an [EnviroTex resin coat](#optional-envirotex-resin-coat) on the face.
 
 ## Before you print
 
@@ -60,3 +60,19 @@ Waterslide decal paper leaves a thin film that almost disappears under clear coa
 7. **Clear coat.** Apply several light coats rather than one heavy one, with drying time between. Follow the product's instructions for cure time before you assemble the pedal.
 
 Test your clear coat on a scrap print first. Some solvents make the ink run or wrinkle the decal.
+
+## Optional: EnviroTex resin coat
+
+For the toughest finish, pour a coat of **EnviroTex Lite** (a clear, self-levelling pour-on epoxy) over the front face. It works over either method. The result is a thick, glassy layer that protects the artwork from boots and scratches.
+
+Wear gloves and work somewhere ventilated. Follow the product's instructions for mixing and cure times; this is the pedal-specific part.
+
+1. **Tape over the holes from inside** the enclosure, so resin can't run through them.
+2. **Protect the sides.** Resin runs off the edges, so mask the sides with tape, or plan to wipe drips off underneath as it levels. Stand the enclosure face-up on something smaller than it, so drips fall clear.
+3. **Level it.** Check that the face is level before pouring, or the resin will pool at one end.
+4. **Mix and pour.** Mix the two parts exactly as the instructions say, pour onto the centre of the face, and spread it out towards the edges.
+5. **Pop the bubbles.** Breathe gently across the surface, or pass a heat gun or torch over it quickly, keeping it moving.
+6. **Cover and cure.** Cover it loosely to keep dust off and leave it to cure fully.
+7. **Open up the holes.** Remove the tape and clean out or drill through any resin in the holes.
+
+The resin adds thickness to the face. Check that your pots, jacks and footswitch still have enough thread for their nuts before you pour.
