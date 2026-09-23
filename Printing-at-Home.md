@@ -16,7 +16,18 @@ Both methods start the same way, and either can finish with an [EnviroTex resin 
 3. **Print at actual size.** Print at 100% scale and turn off any "fit to page" option.
 4. **Test on plain paper first.** Hold the plain-paper print up to the enclosure and check that the size and hole positions line up.
 
-Both kinds of paper are usually clear. Clear paper lets the enclosure show through, so light colors disappear on a dark enclosure. Design with that in mind, use a white version of the paper, or paint the enclosure a light color first.
+## White doesn't print on clear paper
+
+**Home printers have no white ink.** Anything white in your design is simply left unprinted. On clear sticker or decal paper, that means it's see-through, and on a colored enclosure the enclosure color shows through instead of white. White text on a black enclosure disappears entirely.
+
+Light colors have the same problem to a lesser degree: printer ink is translucent, so pale colors pick up the enclosure color underneath and look muddy or vanish on a dark case.
+
+Ways around it:
+
+- **Use a white or light enclosure**, or paint the enclosure white or a light color first. Everything then prints as it looks on screen.
+- **Use white paper** (white sticker paper or white waterslide decal paper). The paper supplies the white, but the edges of the sticker or decal will show.
+- **Design for it.** Treat white areas as "enclosure color" and pick dark ink colors that stand out against it.
+- **Use UV printing instead.** Tayda's UV printer lays down a white ink undercoat, so white prints properly on any enclosure color (see [[Printing with Tayda UV]]).
 
 ## Method 1: Clear sticker paper
 
