@@ -21,7 +21,7 @@ At the top of the script:
 - **`ENCLOSURES`**: the artboard sizes for each enclosure's face (A), end (B) and side (C). The other sides reuse these: Lid = A, D = B, E = C. To add an enclosure, add a line here, using the sizes from Tayda's guide.
 - **`LAYERS`**: the layer names, bottom to top.
 - **`SAFE_MARGIN_MM`**: how far in from the edge the safe-area guide sits.
-- **`GUIDE_COLOUR`**, **`GUIDE_STROKE_MM`**: how the guides look.
+- **`GUIDE_COLOR`**, **`GUIDE_STROKE_MM`**: how the guides look.
 
 ## Contributing
 

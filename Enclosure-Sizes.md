@@ -1,4 +1,4 @@
-Every template is sized exactly to Tayda's UV-print artboard for that side. All sizes are in millimetres, width × height.
+Every template is sized exactly to Tayda's UV-print artboard for that side. All sizes are in millimeters, width × height.
 
 | Enclosure | Face / Lid (A) | Ends (B, D) | Sides (C, E) |
 |---|---|---|---|

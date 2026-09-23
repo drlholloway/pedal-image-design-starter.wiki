@@ -19,7 +19,7 @@ The imperial sizes are the nearest standard drill bits, so they're close to the 
 
 ## Tips
 
-- **Drill small first.** Start with a pilot hole and open it up with a step drill bit, which gives clean, round holes in aluminium.
+- **Drill small first.** Start with a pilot hole and open it up with a step drill bit, which gives clean, round holes in aluminum.
 - **Allow for the finish.** On a painted or powder-coated enclosure, a hole drilled exactly to size can end up tight. Many builders go about 0.5 mm oversize for pots and switches.
 - **Anti-rotation tabs.** Most pots and rotary switches have a small tab beside the bushing. Snap it off with pliers, or drill a small hole for it so the part can't twist.
 - **Leave room for knobs.** The hole is only the bushing; the knob is much larger. Put knob images on the **Knobs & Switches** layer to check they don't collide with each other or cover your labels.

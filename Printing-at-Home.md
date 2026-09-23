@@ -16,7 +16,7 @@ Both methods start the same way, and either can finish with an [EnviroTex resin 
 3. **Print at actual size.** Print at 100% scale and turn off any "fit to page" option.
 4. **Test on plain paper first.** Hold the plain-paper print up to the enclosure and check that the size and hole positions line up.
 
-Both kinds of paper are usually clear. Clear paper lets the enclosure show through, so light colours disappear on a dark enclosure. Design with that in mind, use a white version of the paper, or paint the enclosure a light colour first.
+Both kinds of paper are usually clear. Clear paper lets the enclosure show through, so light colors disappear on a dark enclosure. Design with that in mind, use a white version of the paper, or paint the enclosure a light color first.
 
 ## Method 1: Clear sticker paper
 
@@ -55,7 +55,7 @@ Waterslide decal paper leaves a thin film that almost disappears under clear coa
 2. **Seal inkjet prints.** Inkjet ink runs in water, so give the print a few light coats of clear acrylic and let it dry before cutting. Laser prints usually don't need this; check your paper's instructions.
 3. **Cut it out**, leaving a small margin.
 4. **Soak** the decal in water until it slides freely on its backing, usually 30 to 60 seconds.
-5. **Slide it into place.** Line it up with the holes, then gently push out water and bubbles from the centre outwards. Let it dry fully.
+5. **Slide it into place.** Line it up with the holes, then gently push out water and bubbles from the center outwards. Let it dry fully.
 6. **Open up the holes.** Once dry, cut through the decal over each hole with a sharp hobby knife from the front.
 7. **Clear coat.** Apply several light coats rather than one heavy one, with drying time between. Follow the product's instructions for cure time before you assemble the pedal.
 
@@ -63,14 +63,14 @@ Test your clear coat on a scrap print first. Some solvents make the ink run or w
 
 ## Optional: EnviroTex resin coat
 
-For the toughest finish, pour a coat of **EnviroTex Lite** (a clear, self-levelling pour-on epoxy) over the front face. It works over either method. The result is a thick, glassy layer that protects the artwork from boots and scratches.
+For the toughest finish, pour a coat of **EnviroTex Lite** (a clear, self-leveling pour-on epoxy) over the front face. It works over either method. The result is a thick, glassy layer that protects the artwork from boots and scratches.
 
 Wear gloves and work somewhere ventilated. Follow the product's instructions for mixing and cure times; this is the pedal-specific part.
 
 1. **Tape over the holes from inside** the enclosure, so resin can't run through them.
 2. **Protect the sides.** Resin runs off the edges, so mask the sides with tape, or plan to wipe drips off underneath as it levels. Stand the enclosure face-up on something smaller than it, so drips fall clear.
 3. **Level it.** Check that the face is level before pouring, or the resin will pool at one end.
-4. **Mix and pour.** Mix the two parts exactly as the instructions say, pour onto the centre of the face, and spread it out towards the edges.
+4. **Mix and pour.** Mix the two parts exactly as the instructions say, pour onto the center of the face, and spread it out toward the edges.
 5. **Pop the bubbles.** Breathe gently across the surface, or pass a heat gun or torch over it quickly, keeping it moving.
 6. **Cover and cure.** Cover it loosely to keep dust off and leave it to cure fully.
 7. **Open up the holes.** Remove the tape and clean out or drill through any resin in the holes.

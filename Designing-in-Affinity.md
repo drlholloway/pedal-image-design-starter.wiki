@@ -9,16 +9,16 @@ If you'll make several pedals in the same enclosure, save one copy as an Affinit
 ## Design
 
 - **Lay out the holes first.** Put circles on the **Holes** layer from your drill template, sized using [[Hole Sizes]]. Everything else fits around them.
-- **Keep text inside the safe area.** Turn on **Guides** to see it. Background colour and texture can run right to the edge; that's what the extra space is for.
-- **Work in millimetres.** The document is already set up at real size, so a 24 mm knob is 24 mm across.
+- **Keep text inside the safe area.** Turn on **Guides** to see it. Background color and texture can run right to the edge; that's what the extra space is for.
+- **Work in millimeters.** The document is already set up at real size, so a 24 mm knob is 24 mm across.
 - **Put each element on its layer** (see [[Template Layers]]). Select a layer before you draw, and new objects land in it.
 - **Preview with knobs.** Drop knob and footswitch images on the **Knobs & Switches** layer to check nothing important is covered.
 
-## Colour
+## Color
 
-Printers can't reproduce every colour you see on screen. Very bright RGB greens, blues and oranges often print duller. If colour accuracy matters, order one test enclosure before a batch.
+Printers can't reproduce every color you see on screen. Very bright RGB greens, blues and oranges often print duller. If color accuracy matters, order one test enclosure before a batch.
 
-On a coloured or bare-metal enclosure, anything you leave transparent shows the enclosure through it. That can be a design feature: a logo printed straight onto raw aluminium looks great.
+On a colored or bare-metal enclosure, anything you leave transparent shows the enclosure through it. That can be a design feature: a logo printed straight onto raw aluminum looks great.
 
 ## Export
 
