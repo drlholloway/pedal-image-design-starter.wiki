@@ -5,7 +5,8 @@ Typical drill sizes for common pedal parts. Use them to draw accurate circles on
 | **Pots and switches** | | | |
 | 16 mm pot (Alpha style, M7 bushing) | 7 mm | 9/32" | 0.281" |
 | 9 mm pot with threaded bushing | 7 mm | 9/32" | 0.281" |
-| Rotary switch (3/8" bushing) | 9.5 mm | 3/8" | 0.375" |
+| Rotary switch, Alpha style (1P12T, 3P4T, 4P3T; 3/8" bushing) | 9.5 mm | 3/8" | 0.375" |
+| Mini rotary switch (1P8T, 2P4T; 16 mm body) | 9 mm | 23/64" | 0.359" |
 | Mini toggle switch (1/4" bushing) | 6.5 mm | 1/4" | 0.250" |
 | 3PDT footswitch | 12 mm | 15/32" | 0.469" |
 | **Jacks** | | | |
@@ -20,7 +21,7 @@ Typical drill sizes for common pedal parts. Use them to draw accurate circles on
 | 3 mm LED with bezel | 6 mm | 15/64" | 0.234" |
 | 3 mm LED lens | 4.5 mm | 11/64" | 0.172" |
 
-The imperial sizes are the nearest standard drill bits, so they're close to the metric sizes but not identical. See also PedalPCB's [drill size chart](https://wiki.pedalpcb.com/wiki/Drill_Sizes), the source for the LED bezel, LED lens and DC jack sizes.
+The imperial sizes are the nearest standard drill bits, so they're close to the metric sizes but not identical. Sources: PedalPCB's [drill size chart](https://wiki.pedalpcb.com/wiki/Drill_Sizes) for the LED bezel, LED lens and DC jack sizes, and StompBoxParts' [rotary switch listings](https://stompboxparts.com/rotary-switches/) for the rotary switches.
 
 **Always check your actual parts.** Sizes vary between manufacturers, especially DC jacks, LED bezels and 9 mm pots. Measure the threaded bushing with calipers, or check the datasheet, before you drill.
 
