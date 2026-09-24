@@ -1,19 +1,21 @@
-No UV printer? You can print your design at home with an ordinary inkjet or laser printer. There are two ways to get it onto the enclosure:
+No UV printer? There are three ways to finish a pedal at home. The first two use an ordinary inkjet or laser printer; the third is printed for you by a service and applied at home.
 
-| | [Clear sticker paper](#method-1-clear-sticker-paper) | [Waterslide decals](#method-2-waterslide-decals) |
-|---|---|---|
-| **Effort** | Low: print, cut, stick | More: soak, slide, dry, clear coat |
-| **Look** | Visible sticker edge, slight sheen | Thin film that blends into the paint once clear-coated |
-| **Clear coat** | Optional | Needed |
-| **Good for** | Quick builds, prototypes, first pedals | A finish closer to a painted or printed pedal |
+| | [Clear sticker paper](#method-1-clear-sticker-paper) | [Waterslide decals](#method-2-waterslide-decals) | [UV DTF transfers](#method-3-uv-dtf-transfers) |
+|---|---|---|---|
+| **Printed by** | You | You | A print service |
+| **Effort** | Low: print, cut, stick | More: soak, slide, dry, clear coat | Low: squeegee, peel, apply |
+| **Look** | Visible sticker edge, slight sheen | Thin film that blends into the paint once clear-coated | Only the ink transfers, with no film or edge; slightly raised |
+| **Prints white?** | Only on white paper | Only on white paper | Yes |
+| **Clear coat** | Optional | Needed | Optional |
+| **Good for** | Quick builds, prototypes, first pedals | A finish closer to a painted or printed pedal | A near-UV-printed look without a UV printer |
 
-Both methods start the same way, and either can finish with an [EnviroTex resin coat](#optional-envirotex-resin-coat) on the face.
+All three start the same way, and any of them can finish with an [EnviroTex resin coat](#optional-envirotex-resin-coat) on the face.
 
 ## Before you print
 
 1. **Hide the preview layers.** In Affinity, hide **Holes**, **Knobs & Switches** and **Guides**.
-2. **Export at 300 DPI or more**, as a PDF or PNG.
-3. **Print at actual size.** Print at 100% scale and turn off any "fit to page" option.
+2. **Export at 300 DPI or more**, as a PDF or PNG. For UV DTF, export a PNG with a transparent background.
+3. **Print at actual size.** Print at 100% scale and turn off any "fit to page" option. (For UV DTF, see the sizing note under [Method 3](#method-3-uv-dtf-transfers).)
 4. **Test on plain paper first.** Hold the plain-paper print up to the enclosure and check that the size and hole positions line up.
 
 ## White doesn't print on clear paper
@@ -27,7 +29,7 @@ Ways around it:
 - **Use a white or light enclosure**, or paint the enclosure white or a light color first. Everything then prints as it looks on screen.
 - **Use white paper** (white sticker paper or white waterslide decal paper). The paper supplies the white, but the edges of the sticker or decal will show.
 - **Design for it.** Treat white areas as "enclosure color" and pick dark ink colors that stand out against it.
-- **Use UV printing instead.** Tayda's UV printer lays down a white ink undercoat, so white prints properly on any enclosure color (see [[Printing with Tayda UV]]).
+- **Use UV DTF transfers or UV printing instead.** Both lay down white ink, so white prints properly on any enclosure color (see [Method 3](#method-3-uv-dtf-transfers) and [[Printing with Tayda UV]]).
 
 ## Method 1: Clear sticker paper
 
@@ -72,9 +74,30 @@ Waterslide decal paper leaves a thin film that almost disappears under clear coa
 
 Test your clear coat on a scrap print first. Some solvents make the ink run or wrinkle the decal.
 
+## Method 3: UV DTF transfers
+
+UV DTF (direct-to-film) transfers are printed for you by a service such as [Ninja Transfers](https://ninjatransfers.com/products/uv-dtf-stickers-decals-by-size). The ink is printed with a white layer onto a carrier film. When you apply it, only the ink transfers to the enclosure: no sticker edge and no film. Transparent parts of your design stay bare metal or paint.
+
+### Preparing the file
+
+- **Export a PNG with a transparent background**, at 300 DPI or more. Anything transparent won't be printed, and the enclosure shows through there.
+- **Make the holes transparent.** Since only ink transfers, you can leave the hole positions unprinted so there's nothing to cut away later.
+- **Check the size.** Services sell transfers in preset sizes and scale your artwork proportionally to fit the size you pick. Choose a size whose longest side matches your artwork's longest side (a 1590B face is 108.5 mm, about 4.27"), and check the final dimensions before you order.
+
+### Applying it
+
+Follow the service's own instructions. Ninja Transfers' steps are roughly:
+
+1. **Clean the enclosure** with soap and water, or a 50/50 mix of rubbing alcohol and water.
+2. **Squeegee the back.** Cut the transfer out, lay it face down, and squeegee firmly 2 to 4 times.
+3. **Peel the backing** slowly, checking the whole design lifts onto the top carrier sheet.
+4. **Place it** on the enclosure, squeegee firmly 2 to 4 times, and **slowly peel off the carrier sheet**, checking every part has stuck. If something lifts, lay the sheet back down and squeegee again.
+
+Small text and thin lines need more pressure and a slower peel.
+
 ## Optional: EnviroTex resin coat
 
-For the toughest finish, pour a coat of **EnviroTex Lite** (a clear, self-leveling pour-on epoxy) over the front face. It works over either method. The result is a thick, glassy layer that protects the artwork from boots and scratches.
+For the toughest finish, pour a coat of **EnviroTex Lite** (a clear, self-leveling pour-on epoxy) over the front face. It works over any of the three methods. The result is a thick, glassy layer that protects the artwork from boots and scratches.
 
 Wear gloves and work somewhere ventilated. Follow the product's instructions for mixing and cure times; this is the pedal-specific part.
 

@@ -9,7 +9,7 @@ Designing graphics for a guitar pedal can be daunting: every enclosure has its o
 3. **[[Designing in Affinity]]**: open a template and start drawing.
 4. Print it, one of two ways:
    - **[[Printing with Tayda UV]]**: send it off to be printed directly on the enclosure.
-   - **[[Printing at Home]]**: clear sticker paper or waterslide decals from an inkjet or laser printer.
+   - **[[Printing at Home]]**: clear sticker paper or waterslide decals from your own printer, or UV DTF transfers from a print service.
 
 ## Reference
 
