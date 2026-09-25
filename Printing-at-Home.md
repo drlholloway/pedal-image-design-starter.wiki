@@ -110,3 +110,7 @@ Wear gloves and work somewhere ventilated. Follow the product's instructions for
 7. **Open up the holes.** Remove the tape and clean out or drill through any resin in the holes.
 
 The resin adds thickness to the face. Check that your pots, jacks and footswitch still have enough thread for their nuts before you pour.
+
+### Further reading
+
+- [EnviroTex Build Guide](https://forum.pedalpcb.com/threads/envirotex-build-guide-final-update.18510/) on the PedalPCB forum: a detailed step-by-step guide to pouring EnviroTex on a pedal enclosure.
