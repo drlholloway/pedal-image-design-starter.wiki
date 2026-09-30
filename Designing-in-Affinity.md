@@ -4,7 +4,16 @@
 2. Check the Layers panel. You should see the seven layers from [[Template Layers]].
 3. Save it as an Affinity document (`.afdesign`) before you start, so you're not editing the SVG.
 
-If you'll make several pedals in the same enclosure, save one copy as an Affinity template. Then it appears when you start a new document and you skip the import step.
+## Set units to millimeters
+
+The templates open at real size, but Affinity shows the rulers in pixels, and font sizes and stroke widths in points. Switch everything to millimeters so it matches [[Enclosure Sizes]] and [[Hole Sizes]]:
+
+1. **File › Document Setup**, and set **Units** to **Millimeters**. The rulers and the Transform panel now read in mm. Check that the size is right, for example 56 × 108.5 mm for a 1590B face.
+2. Open **Settings** (**Affinity › Settings** on a Mac, **Edit › Settings** on Windows) and go to **User Interface**. Turn off **Show lines in points** and **Show text in points**. Stroke widths and font sizes now follow the document units too.
+
+The Settings change applies to every document, so you only do it once. Document Setup is per document, so you repeat step 1 for each template you open.
+
+If you'll make several pedals in the same enclosure, save a copy as an Affinity template once the units are set. It then appears when you start a new document, already in millimeters, and you skip both the import and step 1.
 
 ## Design
 
@@ -15,7 +24,6 @@ If you'll make several pedals in the same enclosure, save one copy as an Affinit
 
   Everything else fits around the holes. Double-click the ruler corner to put the origin back at the top-left.
 - **Keep text inside the safe area.** Turn on **Guides** to see it. Background color and texture can run right to the edge; that's what the extra space is for.
-- **Work in millimeters.** The document is already set up at real size, so a 24 mm knob is 24 mm across.
 - **Put each element on its layer** (see [[Template Layers]]). Select a layer before you draw, and new objects land in it.
 - **Preview with knobs.** Drop knob and footswitch images on the **Knobs & Switches** layer to check nothing important is covered.
 
